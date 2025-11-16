@@ -59,7 +59,7 @@ Digging through the roots of New York City's first micro-forest and the thriving
 
 A profile on Nepalese designer Prabal Gurung through his career in fashion and activism 
 
-[Read the story here.] (https://www.cntraveler.com/story/prabal-gurung-walk-like-a-girl-interview)
+[Read the story here.](https://www.cntraveler.com/story/prabal-gurung-walk-like-a-girl-interview)
 
 ![Prabal Lede](/assets/prabal.png)
 
