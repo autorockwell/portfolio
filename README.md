@@ -55,6 +55,12 @@ Digging through the roots of New York City's first micro-forest and the thriving
 
 ![Healing Forest Lede](/assets/Lede_HealingForest.png)
 
+### "Prabal Gurung Celebrates His Nepalese Upbringing in Memoir Walk Like a Girl" | Interview with designer Prabal Gurung for _Condé Nast Traveler_
+
+A profile on Nepalese designer Prabal Gurung through his career in fashion and activism 
+
+[Read the story here.] (https://www.cntraveler.com/story/prabal-gurung-walk-like-a-girl-interview)
+
 ### "This New Cookbook Is an Essential Guide Through Taiwan’s Culinary Landscape" | Review of Clarissa Wei's _Made in Taiwan_ for _Epicurious_
 
 A review of Taiwanese journalist and food writer Clarissa Wei's debut cookbook, _Made in Taiwan_
