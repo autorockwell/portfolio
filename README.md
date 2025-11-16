@@ -11,27 +11,29 @@ B.A., English and Computer Science | Columbia University (_June 2024_)
 
 **Editorial Assistant at _Condé Nast Traveler_ (_June 2024 - Present_)**
 
-- Acts as primary contact for the magazine's Destinations vertical comprised of:
+- Acts as primary editor and contact for the magazine's Destinations vertical comprised of:
   - Best things to do, best restaurants, and best hotels guides
   - The "Eat, Stay, Play" column
   - Features on accessible hospitality
 - Project manages production on the annual _Readers' Choice Awards_
 - Writes, commissions, and edits on the magazine's books and literature beat
-- Writes as a member of _CNT_'s news desk
+- Writes timely news pieces as a member of _CNT_'s news desk
 
 ![BA Logo](/assets/ba_thumb.png)
 
 **Editorial Intern at _Bon Appétit_ (_June 2023 - August 2023_)**
+- Produced galleries, cookbook reviews, and technique articles for _Bon Appétit_ and _Epicurious_
+- Catalogued and performed data analysis on _Bon Appétit_'s inaugural best recipe collection
 - Worked in the Test Kitchen on recipe development and testing for the 2023 Thanksgiving Issue
 - Created original graphics and assets for _Bon Appétit_'s website using Illustrator and Photoshop
-- Produced galleries, cookbook reviews, and technique articles for _Bon Appétit_ and _Epicurious_
 
 ![n+1 Logo](/assets/n_thumb.png)
 
 **Editorial Intern at _n+1_ (_January 2023 - May 2023_)**
 - Fact-checked and edited pieces by Sander Plejj, Thomas de Monchaux, Nicholas Dames, and Jared Jackson for _n+1_'s 45th issue, "Attachment"
+- Wrote captions and footnotes for the front of book "Intellectual Situation"
 - Sourced original art for Nicholas Dames's _Solenoid_ review
-- Evaluated submissions and conducted website administration on WordPress
+- Evaluated submissions in the inbox and conducted website administration on WordPress
 
 ## Clips and Projects 
 
