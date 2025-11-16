@@ -67,6 +67,8 @@ A profile on Nepalese designer Prabal Gurung through his career in fashion and a
 
 News coverage on how the State Department's retirement of the gender marker "X" on passports will impact US passport holders 
 
+![Passport Lede](/assets/passport_lede.png)
+
 ### "This New Cookbook Is an Essential Guide Through Taiwan’s Culinary Landscape" | Review of Clarissa Wei's _Made in Taiwan_ for _Epicurious_
 
 A review of Taiwanese journalist and food writer Clarissa Wei's debut cookbook, _Made in Taiwan_
