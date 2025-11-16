@@ -53,6 +53,10 @@ Digging through the roots of New York City's first micro-forest and the thriving
 
 ![Healing Forest Lede](/assets/Lede_HealingForest.png)
 
+### "This New Cookbook Is an Essential Guide Through Taiwan’s Culinary Landscape" | Review of Clarissa Wei's _Made in Taiwan_ for _Epicurious_
+
+[Read the review here.](https://www.epicurious.com/shopping/clarissa-wei-made-in-taiwan-cookbook-preview)
+
 ### _The Soft Fossil Record_ | Graphic senior essay reviewed by the Columbia University English Department
 
 [Read the essay here.](https://www.dropbox.com/scl/fi/mi6wz6igqn2n8lsptw593/full_thesis.pdf?rlkey=m49md6suj3j3v9xwpae96gmgr&st=l165m00g&dl=0)
