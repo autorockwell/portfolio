@@ -13,7 +13,7 @@ B.A., English and Computer Science | Columbia University (_June 2024_)
 
 [_Condé Nast Traveler_ contributor page](https://www.cntraveler.com/contributor/kat-chen)
 
-- Acts as primary editor and contact for the magazine's Destinations vertical comprised of:
+- Acts as primary editor and contact for the magazine's "Destinations" vertical comprised of:
   - Best things to do, best restaurants, and best hotels guides
   - The "Eat, Stay, Play" column
   - Features on accessible hospitality
