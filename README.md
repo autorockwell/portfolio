@@ -61,6 +61,8 @@ A profile on Nepalese designer Prabal Gurung through his career in fashion and a
 
 [Read the story here.] (https://www.cntraveler.com/story/prabal-gurung-walk-like-a-girl-interview)
 
+![Prabal Lede](/assets/prabal.png)
+
 ### "This New Cookbook Is an Essential Guide Through Taiwan’s Culinary Landscape" | Review of Clarissa Wei's _Made in Taiwan_ for _Epicurious_
 
 A review of Taiwanese journalist and food writer Clarissa Wei's debut cookbook, _Made in Taiwan_
