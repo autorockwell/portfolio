@@ -55,6 +55,8 @@ Digging through the roots of New York City's first micro-forest and the thriving
 
 ### "This New Cookbook Is an Essential Guide Through Taiwan’s Culinary Landscape" | Review of Clarissa Wei's _Made in Taiwan_ for _Epicurious_
 
+A review of Taiwanese journalist and food writer Clarissa Wei's debut cookbook, _Made in Taiwan_
+
 [Read the review here.](https://www.epicurious.com/shopping/clarissa-wei-made-in-taiwan-cookbook-preview)
 
 ![Cookbook Lede](/assets/sticky_rice.png)
