@@ -1,4 +1,4 @@
-# Writer and Editor
+# Journalist and Editor
 
 ### Technical Skills: Python, SQL, Adobe Suite, Google Suite
 
