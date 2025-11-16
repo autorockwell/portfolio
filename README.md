@@ -57,13 +57,15 @@ Digging through the roots of New York City's first micro-forest and the thriving
 
 ### "Prabal Gurung Celebrates His Nepalese Upbringing in Memoir Walk Like a Girl" | Interview with designer Prabal Gurung for _Condé Nast Traveler_
 
-A profile on Nepalese designer Prabal Gurung through his career in fashion and activism 
-
 [Read the story here.](https://www.cntraveler.com/story/prabal-gurung-walk-like-a-girl-interview)
+
+A profile on Nepalese designer Prabal Gurung through his career in fashion and activism 
 
 ![Prabal Lede](/assets/prabal.png)
 
 ### "What to Know About the New Policy on Passport Gender Markers" | News explainer for _Condé Nast Traveler_
+
+[Read the story here.](https://www.cntraveler.com/story/what-to-know-about-the-new-policy-on-passport-gender-markers)
 
 News coverage on how the State Department's retirement of the gender marker "X" on passports will impact US passport holders 
 
