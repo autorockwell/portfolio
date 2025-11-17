@@ -1,5 +1,7 @@
 # Journalist, Editor, and Illustrator
 
+![Header Image](/assets/Header_Image.png)
+
 ### Technical Skills: Python, SQL, Adobe Suite, Google Suite
 
 ## Education
