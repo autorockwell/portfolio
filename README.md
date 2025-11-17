@@ -1,4 +1,4 @@
-# Journalist and Editor
+# Journalist, Editor, and Illustrator
 
 ### Technical Skills: Python, SQL, Adobe Suite, Google Suite
 
@@ -32,7 +32,7 @@ B.A., English and Computer Science | Columbia University (_June 2024_)
 ![n+1 Logo](/assets/n_thumb.png)
 
 **Editorial Intern at _n+1_ (_January 2023 - May 2023_)**
-- Fact-checked and edited pieces by Sander Plejj, Thomas de Monchaux, Nicholas Dames, and Jared Jackson for _n+1_'s 45th issue, "Attachment"
+- Fact-checked and edited pieces by Jared Jackson, Nicholas Dames, Sander Pleij, and Thomas de Monchaux for _n+1_'s 45th issue, "Attachment"
 - Wrote captions and footnotes for the front of book "Intellectual Situation"
 - Sourced original art for Nicholas Dames's _Solenoid_ review
 - Evaluated submissions in the inbox and conducted website administration on WordPress
