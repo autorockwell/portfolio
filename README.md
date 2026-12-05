@@ -1,4 +1,4 @@
-# Journalist, Editor, and Illustrator 
+# Journalist, Multimedia Editor, and Illustrator 
 
 ![Header Image](/assets/Header_Image.png)
 
