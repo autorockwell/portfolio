@@ -108,6 +108,10 @@ For my senior essay in English, I produced an 97-page graphic thesis on the Taiw
 
 ### [@animatikat](https://www.instagram.com/animatikat/?hl=en)
 
+### [Inside NYC's Pool Scene, the City's Great Equalizer] (https://www.cntraveler.com/story/inside-nycs-pool-scene-the-citys-great-equalizer) | _Condé Nast Traveler_
+
+![pool gif](pool_map.gif)
+
 ### [_Women Who Travel_ Instagram Gift Guide](https://www.instagram.com/p/DDhy6Ssxv7Y/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==) | _Condé Nast Traveler_
 
 ![Gift guide](/assets/wwt_guide_clip_loop_infinite.gif)
