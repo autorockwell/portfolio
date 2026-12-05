@@ -9,6 +9,21 @@ B.A., English and Computer Science | Columbia University (_June 2024_)
 
 ## Work Experience
 
+![mixed feelings Logo](/assets/mf.png)
+
+**Editor and visual reporter at _mixed feelings_ (_June 2026 - Present_)**
+
+[About _mixed feelings_](https://www.mixedfeelings.earth/about)
+
+- Conceived, designed, illustrated, animated, and developed an interactive personality quiz, “Which Creepy-Crawly Are You?,” for the magazine’s SCARYCUTE issue, using HTML, CSS, and JavaScript
+- Art-directs and designs print spreads and digital layouts for the publication and its Substack
+- Story-edits microfiction, cultural features, and front-of-book copy, shaping editorial concepts and visual presentation
+- Creates original illustrations, animations, and multimedia assets for the magazine’s social media and digital rollout
+
+![cc spread](/assets/Spread.png)
+
+_Take the Creepy-Crawly Quiz here:_ [Crawl! Don't run...](https://gacha.animatikat.workers.dev/)
+
 ![CNT Logo](/assets/cnt_thumb.png)
 
 **Editorial Assistant at _Condé Nast Traveler_ (_June 2024 - Present_)**
